@@ -1,5 +1,3 @@
-Proyecto David Álvarez de Luna Quintana
-
 1.	PRESENTACIÓN DEL PROYECTO
 1.1.        Explicación
 Mi proyecto consiste en un juego con gráficos 2d creado en Unity con integración con base de datos.
@@ -32,7 +30,7 @@ Existen en el mercado numerosos videojuegos que dan al jugador la posibilidad de
  
 Ejemplos en el sector
 Shin Megami Tensei (1991)
-En este videojuego JRPG, el jugador lucha por sufrir en un Japón apocalíptico dominado por demonios, que se dividen en dos bandos, ley y caos. Durante el desarrollo del juego, el jugador tomará decisiones que determinarán si sigue el camino de la ley, el caos, o la neutralidad.
+En este videojuego JRPG, el jugador lucha por sobrevivir en un Japón apocalíptico dominado por demonios, que se dividen en dos bandos, ley y caos. Durante el desarrollo del juego, el jugador tomará decisiones que determinarán si sigue el camino de la ley, el caos, o la neutralidad.
 Este videojuego inició una saga que siguen publicando productos a día de hoy.
  
 The Oregon Trail (1971)
@@ -44,11 +42,18 @@ En este juego te metes en la piel de una estudiante que ha vuelto a estudiar a s
 Triangle Strategy (2022)
 En este videojuego RPG de estrategia por turnos, con estética denominada HD-2D, tres países están en guerra por la escasez de sal y hierro. El jugador es el patriarca de una pequeña casa noble, y decidirá cómo actuar a lo largo de la guerra intentando convencer a cada uno de sus aliados de que le siga el camino que ha decidido tomar. Sus decisiones afectan al desarrollo de la historia.
 
+Análisis DAFO:
+El análisis DAFO define la situación de mi producto desde dos puntos de vista: Interno y externo. Se examinan las fortalezas y debilidades del producto de manera interna, y las oportunidades y amenazas teniendo en cuenta factores externos, como la competencia.
+Fortalezas: Estética 2D atractiva para muchos jugadores, sistema que permite compartir los resultados con otros jugadores.
+Debilidades: Duración corta.
+Oportunidades: Incremento de jugadores interesados en experiencias de juego que se alejan de la acción.
+Amenazas: La competencia es amplia y sus juegos cuentan con mayor presupuesto.
+
 1.3.        Valor del Producto
 Mi intención con este proyecto es aplicar los conocimientos obtenidos en el ciclo formativo para hacer poder crear un pequeño mundo diseñado por mí, que otras personas puedan experimentar.
 Mi producto ofrece al consumidor una alternativa que mezcla el encanto de los gráficos 2D con una historia ligera y un sistema de toma de decisiones que puedes compartir con otros jugadores a través de la aplicación, que le permitirá consultar sus decisiones en cualquier momento.
 La intención es que los jugadores a los que les guste este tipo de juegos pasen un rato entretenido. 
-El proyecto finalizado será distribuido al público mediante plataformas de compra de juegos, como Steam.
+Si la calidad del juego finalizado es suficiente, el proyecto finalizado será distribuido al público mediante plataformas de compra de juegos, como Steam.
 
 
 2. PLANIFICACIÓN DE TAREAS Y ESTIMACIÓN DE COSTES
@@ -56,6 +61,19 @@ El proyecto finalizado será distribuido al público mediante plataformas de com
 		2.1.1.	Planificación
 La planificación de tareas se hace desde Github, en su apartado de Projects. La siguiente imagen representa la planificación en una fase intermedia del proyecto, en formato kanban.
 
+
+Los hitos llevados a cabo a lo largo de la elaboración de este documento son los siguientes:
+03/04/2022: Explicación resumida del proyecto.
+10/04/2022: Análisis de la solución (requisitos, mapas de usuario...)
+15/04/2022: Estudio de mercado, valor del producto.
+22/04/2022: Análisis de escenarios (casos de uso, mapas de interacción...)
+06/05/2022: Estimación de costes y recursos: hardware, software y humanos. Herramientas usadas. Gestión de riesgos. 
+13/05/2022: Diseño de la interfaz de usuario y prototipos.
+18/05/2022: Diagrama de clases. Diseño de la persistencia de la información (Relacional, NoSQL...)
+23/05/2022: Arquitectura del sistema
+29/05/2022: Análisis tecnológico.
+12/06/2022: Elementos a implementar.
+03/04/2022: Entrega de proyecto, documentación y repositorio.
 
 		2.1.2.	Flujo de trabajo en Gitflow
 El fluyo de trabajo del proyecto cuenta con dos ramas: Main y Develop, ambas publicadas en remoto. Se trabajará sobre la rama Develop y el progreso se pasará a la rama Main cuando se consideré que se han realizado cambios estables en la aplicación.
