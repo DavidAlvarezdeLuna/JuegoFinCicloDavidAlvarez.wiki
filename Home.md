@@ -82,6 +82,48 @@ Para gestionar la elevada cantidad de archivos que se generan en un proyecto de 
 		2.1.3.	Wiki del proyecto
 Para incluir la documentación del proyecto, Github cuenta con un apartado Wiki, donde publicaré el documento con información referente al proyecto que estoy realizando actualmente, el cual se continuará actualizando en sucesivas entregas.
 
+	2.2.	Estimación de costes y recursos
+La estimación de costes variará durante el desarrollo del proyecto, debido a las necesidades que puedan surgir, como pueden ser la publicación del juego o la necesidad de comprar assets para mejorar la calidad del producto final.
+
+2.2.1.	Hardware
+Las necesidades de Hardware en el proyecto son escasas, debido a que disponía del material utilizado para el desarrollo del proyecto y comprobación de su funcionamiento. Un ordenador y un dispositivo móvil. También se contará con un memoria externa para almacenar una copia del proyecto.
+
+2.2.2.	Software
+-	Unity: Programa de desarrollo de videojuegos. Gratuito
+-	Assets de Unity: Elementos utilizados en la elaboración del juego, como sprites o efectos de sonido. Se utilizan assets gratuitos, aunque no se descarta la posibilidad de recurrir a pagar por assets si son determinantes para el proyecto y no puedo emularlos con herramientas gratuitas.
+-	Visual studio code: IDE para programación en distintos lenguajes, incluido C#. Gratuito
+-	Android Studio y emulador móvil: IDE para programación con lenguaje Kotlin para desarrollo de aplicaciones Android. Gratuitos
+-	Github y Github Desktop: Plataforma de control de versiones en remoto (Github) o en local (Github Desktop). Gratuitos
+-	FireBase: Plataforma ubicada en la nube que permite la sincronización de proyectos. Gratuito para mis necesidades actuales en el proyecto (almacenar datos de jugadores y variables generadas durante la partida)
+-	Software para edición de assets y elaboración de retratos de los personajes (IbisPaint X), gratuito
+-	Microsoft Office: Paquete de aplicaciones de escritorio para creación y edición de documentos. Licencia disponible.
+-	Steam: Plataforma de distribución de videojuegos. 100$ por juego publicado, reembolsable si se alcanzan los 1000$ de beneficios
+-	PlayStore: Plataforma de distribución de aplicaciones de Android. 25€ por aplicación publicada.
+
+2.2.3.	Humanos
+El proyecto será desarrollado por una persona, que distribuirá su tiempo entre el desarrollo del juego (código, búsqueda y preparación de assets, pruebas), y la elaboración de documentación.
+Tiempo dedicado al desarrollo del juego: 300 horas
+Tiempo dedicado a elaborar la documentación: 50h
+
+	2.3.	Herramientas usadas
+El desarrollo del juego se realizará a través de la herramienta especializada Unity. El código del juego se escribe en Visual Studio Code. El desarrollo de la aplicación se realiza en Android Studio. La preparación de algunos assets personalizados se realiza a través de IbisPaint X. La elaboración de documentación se realiza con Microsoft Office y Google Docs. Para el control de versiones se emplea Github.
+
+2.4.	Gestión de riesgos
+Planificación:
+Problemas derivados del tiempo de entrega: La prioridad es finalizar una versión estable del proyecto, que demuestre sus funcionalidades y sea capaz de expresar la idea del proyecto. Una vez elaborada esa versión, se buscará mejorar la ambientación del juego y añadir contenido.
+Retrasos respecto a la planificación: Se priorizará el juego sobre la aplicación. Por ejemplo, en caso de no tener tiempo para hacer la aplicación, los resultados de la partida se presentarían al jugador a través de un canvas al finalizar la partida.
+	Organización y Gestión:
+Una sola persona a cargo del proyecto: Los esfuerzos se centran en poder hacer una partida completa del juego. Cuando se alcance ese objetivo, se priorizará mejorar el juego y el código.
+	Herramientos de desarrollo:
+Alguna herramienta no funciona como se esperaba: Se intentará solucionar el problema. Si no es posible, se buscará una alternativa o se intentará que el proyecto funcione sin esa herramienta(por ejemplo, si no es posible implementar un sistema de guardado, se exigirá que se supere el juego en una sesión de juego, y se reducirá la duración si se cree necesario).
+La curva de aprendizaje de las herramientas es elevada: Antes de implementar una herramienta no conocida, se estudiará la funcionalidad principal, para asegurarse de que puede realizar la función deseada de forma sencilla.
+
+Producto:
+El código no está estructurado de forma óptima: Se prioriza que el juego realice las funcionalidades pretendidas. Debido a la naturaleza cambiante del juego y a posibles problemas, el código puede no estar estructurado de la mejor manera posible. Cuando se finalice el juego, se realizará una revisión exhaustiva del código con el objetivo de mejorarlo.
+Falta de calidad: Al priorizar la finalización de una partida, es posible que algunos puntos concretos no queden ambientados como se desearía. Si no suponen un problema a la hora de continuar el proyecto, se tratarán posteriormente (Por ejemplo, que un personaje no se mueva como se desea pero llegue igualmente a su destino)
+Problemas al intentar hacer mas accesible el proyecto: En este caso, el proyecto está siendo probada en Windows (el juego) y Android (la aplicación). Extender el proyecto a otros sistemas, como Linux o iOS, podría presentar complicaciones que no forman parte del propósito inicial del proyecto.
+
+
 3.	ANÁLISIS DE LA SOLUCIÓN
 3.1.        Requisitos 
 3.1.1.      Requisitos Funcionales
