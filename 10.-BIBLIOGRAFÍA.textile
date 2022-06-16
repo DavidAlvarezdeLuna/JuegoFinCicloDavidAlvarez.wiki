@@ -1,0 +1,17 @@
+10. BIBLIOGRAFÍA
+https://assetstore.unity.com/
+https://itch.io/
+https://opengameart.org/content/lpc-collection
+https://www.toulouselautrec.edu.pe/blogs/herramientas-crear-videojuego
+https://firebase.google.com/docs/unity/setup?hl=es-419
+https://klaudiabronowicka.com/blog/making-a-visual-novel-with-unity-1/
+https://videlais.com/2019/07/08/unity-ink-part-1-importing-and-testing/ 
+https://www.arsys.es/blog/phpmyadmin
+https://es.wikipedia.org/wiki/Videojuego_de_aventura
+https://www.eleconomista.es/diccionario-de-economia/analisis-dafo
+https://www.youtube.com/watch?v=eTQ7-Y9w3Yk
+https://elcomercio.pe/respuestas/que-significa-el-color-rojo-amarillo-blanco-rosa-azul-y-verde-psicologia-de-los-colores-tdex-revtli-noticia/
+https://www.webyempresas.com/ejemplos-de-diagramas-de-casos-de-uso/
+https://www.yeeply.com/blog/guia-subir-app-google-play-store/
+https://forum.unity.com/threads/enable-multidex-support-for-unity-2020.990440/
+https://www.noveltech.dev/import-tilemap-unity/
