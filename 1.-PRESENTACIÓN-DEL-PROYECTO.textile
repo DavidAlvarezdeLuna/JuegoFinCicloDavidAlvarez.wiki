@@ -53,20 +53,6 @@ Si la calidad del juego finalizado es suficiente, el proyecto finalizado será d
 
 
 
-
-
-
-
-
-
-
-
-
-
-8. MANUAL DE USO
-El manual de uso del juego se encuentra en el siguiente enlace:
-https://github.com/DavidAlvarezdeLuna/JuegoFinCicloDavidAlvarez/blob/main/manual_fuente_cristal.pdf 
-
 9. VALORACIÓN Y CONCLUSIONES
 Este proyecto ha supuesto una experiencia muy interesante para mí. La primera razón es que ver como la idea que tuve al principio ha ido cogiendo forma, enfrentándome a los problemas que han ido surgiendo, hace que ver el resultado final me haga sentir que el esfuerzo ha valido la pena. Por otro lado, tenía curiosidad sobre lo que implica crear un videojuego, pero suponía mucho tiempo y esfuerzo, y este proyecto ha supuesto mi oportunidad para crear uno seriamente.
 He podido aplicar los conocimientos adquiridos a lo largo del ciclo, especialmente los relativos a Unity. También los conocimientos generales que he aprendido me han ayudado a saber proceder frente a errores y a comprender las nuevas herramientas que he utilizado en el desarrollo del proyecto.
