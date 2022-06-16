@@ -52,47 +52,7 @@ Si la calidad del juego finalizado es suficiente, el proyecto finalizado será d
 
 
 
-3. ANÁLISIS DE LA SOLUCIÓN
-3.1.        Requisitos 
-3.1.1.      Requisitos Funcionales
-•	RF1: Al iniciar el juego, el usuario se debe registrar o iniciar sesión.
-•	RF2: El jugador puede cerrar sesión.
-•	RF3: Pulsando el botón de salir, se cerrará la aplicación.
-•	RF4: Al iniciar el juego, el jugador tendrá la posibilidad de comenzar una partida, continuar la partida, ver los créditos, consultar los resultados  y salir del juego.
-•	RF5: La opción de consultar resultados solo estará disponible para jugadores que hayan superado la partida al menos una vez, lo cual será debidamente comunicado al jugador.
-•	RF6: En la partida, el jugador tendrá controles para mover a su personaje (palanca direccional), hablar con los personajes no controlables del juego (botón A) y acceder a un menú de pausa (botón PAUSA).
-•	RF7: En algunas fases del juego el personaje tendrá algún control adicional. Por ejemplo, en un minijuego, disparará con una arma de juguete pulsando el botón B.
-•	RF8: El menú de pausa ofrecerá información sobre controles del juego y la posibilidad de salir de la partida.
-•	RF9: El juego se estructura en varias escenas secuenciadas y claramente diferenciadas.
-•	RF10: En cada escena, el jugador deberá hablar con los personajes no controlables que habitan el pueblo y realizar los minijuegos requeridos antes de poder pasar a la siguiente escena.
-•	RF11: Diversas acciones realizadas por el jugador serán registradas y tenidas en cuenta a lo largo del desarrollo del juego.
-•	RF12: La partida se guardará al finalizar cada escena.
-•	RF13: Al finalizar el juego, el jugador obtendrá acceso a la consulta de resultados.
- 
-3.1.2.      Requisitos No Funcionales
-•	RNF1: El registro del jugador y la información recabada a lo largo del juego serán almacenados en Firebase.
-•	RNF2: El registro se hace con correo.
-•	RNF3: El juego realizará consultas a Firebase.
-•	RNF4: El juego será desarrollado en Unity.
-•	RNF5: El juego tendrá una estética 2D, para lo que requerirá assets. Los assets obtenidos de fuentes externas serán debidamente referenciados en los créditos.
-•	RNF6: A lo largo del juego, se almacenarán algunos datos en variables en el DecisionManager del juego.
-•	RNF7: Al finalizar el juego, las variables se almacenan en la base de datos, y estarán disponibles para ser consultadas.
 
-3.1.3.      Requisitos de Información
-•	RI1: Usuario:
-o	Correo (Clave primaria)
-o	Escena actual
-•	RI2: Datos de la partida: Registro de las decisiones tomadas a lo largo de la partida, que se podrán consultar desde la aplicación tras superar el juego.
-
-3.2.        Análisis de Escenarios
-	En el proyecto se distinguen dos actores:
-•	Usuario: Es la persona que juega al videojuego y consulta datos en la aplicación.
-•	Sistema: Es el encargado de llevar la información del juego a la base de datos, para que se pueda consultar.
-El diagrama de casos de uso que aparece a continuación representa el flujo general de acciones que el usuario realizará al utilizar el producto, además de mostrar el momento en el que se vuelca la información a la base de datos.
-Consideraciones:
-•	Guardar partida es una acción del sistema porque se hace automáticamente al finalizar cada escena
-•	Se considera Finalizar partida como una acción porque es el momento en el que el juego realiza el registro de los datos que los jugadores podrán consultar
- 
 
 
 4. DISEÑO DE LA SOLUCIÓN
