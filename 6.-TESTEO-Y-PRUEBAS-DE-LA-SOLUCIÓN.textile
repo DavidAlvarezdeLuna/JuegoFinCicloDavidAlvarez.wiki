@@ -1,0 +1,130 @@
+6. TESTEO Y PRUEBAS DE LA SOLUCIÓN
+6.1.        Plan de pruebas
+Para comprobar el correcto funcionamiento del juego, se ha elaborado un extenso plan de pruebas desde el registro hasta finalizar la partida.
+Pruebas de login/registro
+•	El usuario debe tener estructura de correo (por ejemplo, [ejemplo@gmail.com](mailto:ejemplo@gmail.com)). La contraseña debe tener al menos 8 caracteres.
+
+ 
+•	Un usuario no registrado puede registrarse, pero no iniciar sesión.
+ 
+•	Cuando un usuario se registra, Firebase almacena el usuario y la contraseña, y se crea un documento en Firestore con su nombre.
+ 
+•	Un usuario registrado no puede volver a registrarse, debe iniciar sesión.
+ 
+
+•	Salir cierra la aplicación
+
+Pruebas del menú inicial
+•	Nueva Partida carga la primera escena del juego, independientemente del progreso del jugador.
+
+
+El usuario [re@gi.com](mailto:re@gi.com) tiene el siguiente documento en Firestore
+ 
+
+El valor de la variable sceneActual es 2, lo cual indica que se encuentra en la escena 2.
+Al pulsar Partida Nueva, se carga la escena 1.
+
+•	Continuar carga la escena donde el usuario dejó de jugar por última vez
+
+Si el usuario [re@gi.com](mailto:re@gi.com) mencionado anteriormente selecciona Continuar, se carga la escena 2.
+
+•	Si un jugador con la partida finalizada pulsa Resultados, verá los datos obtenidos en su partida. Si aún no se ha completado la partida, no podrá ver sus resultados, y le aparecerá un mensaje indicando que es necesario finalizar la partida para ver los resultados.
+
+Un usuario que no ha finalizado la partida y pulsa Resultados ve la siguiente pantalla:
+
+ 
+
+
+Un usuario que ha terminado la partida y pulsa resultados obtiene el siguiente resultado, variable según sus logros:
+
+ 
+
+•	Cerrar sesión vuelve a la pantalla de login
+
+Funciona correctamente.
+
+Guardado de datos
+•	Al finalizar una escena, se actualiza en Firestore el documento del jugador.
+
+Se empieza una partida nueva. Se supera la primera escena, y en Firestore se almacenan correctamente los datos de las variables que han sido modificadas a lo largo de la escena.
+
+•	Solo se puede finalizar una escena tras cumplir ciertos requisitos, como hablar con todos los vecinos y jugar a los minijuegos.
+
+En cada escena se ha comprobado que los requisitos para finalizar escena son los deseados y que no se puede finalizar la escena antes de cumplirlos.
+
+Controles del personaje
+•	Deslizar la palanca direccional hace que el personaje se mueva, con la animación correspondiente a la dirección de movimiento
+     
+
+•	Pulsar A cerca de un elemento interactuable comienza el dialogo correspondiente
+ 
+•	Durante una conversación, el personaje no puede moverse ni se abre el menú de pausa.
+
+Funciona correctamente. En una escena del juego hay un duplicado que comparte el código de controles con el jugador, pero se le ha restringido la función de pausar el juego porque podía hacerlo mientras el jugador esta interactuando. 
+
+
+•	Al pulsar pausa, se abre una pantalla y el personaje no puede moverse
+
+Funciona correctamente. Cuando aparece el menú de pausa, se deshabilitan las opciones de movimiento.
+
+ 
+
+•	En el menú de pausa, pulsar Volver al juego cierra la pantalla de pausa y pulsar Salir de la partida sin guardar cierra la escena actual y carga la pantalla de login/registro
+
+Ambos botones cumplen su función.
+
+Minijuegos
+•	Los minijuegos solo se pueden jugar una vez
+
+Después de hablar con la chica de la tienda en las escenas 2 y 3, el jugador tiene acceso a los minijuegos, a los que solo puede jugar una vez.
+ 
+
+•	En las fases de disparos, al pulsar el botón B se dispara una estrella en la dirección a la que mira el jugador
+
+Las estrellas se instancian al pulsar el botón B
+ 
+
+•	En las fases de disparos, no se permite pausar la partida
+
+El botón de pausa esta deshabilitado en las fases de disparos, para evitar conflictos con el movimiento de las estrellas y los objetivos.
+
+•	En las fases de disparos, si una estrella golpea una diana o un fantasma, se destruyen ambos y se suma un acierto al contador correspondiente
+Funciona correctamente. El resultado acumulado se guarda al final de la escena.
+
+•	En las fases de disparos, si un fantasma golpea al personaje, desaparece el fantasma
+
+El fantasma desaparece y no se suma al contador de fantasmas derrotados.
+
+•	En el minijuego “Duplicator”, pulsar el botón B hace que se abandone la partida
+
+Ocurre correctamente. Cuando se abandona el juego, se registra el número de fases superadas, que se guarda al final de la escena. Se ha decidido dar la opción de abandonar este minijuego por si es demasiado complicado para algunos jugadores.
+
+•	En el minijuego “Duplicator”, si el personaje y su duplicado pisan dos tocones al mismo tiempo, se suma una fase completada a un contador, y se mueven los tocones, salvo si es la última fase, en la que acaba el minijuego.
+
+Funciona correctamente
+
+Específicos de escenas
+•	En la escena 3, hablar con la sirena antes que con el pirata, hace que la sirena se desplace. Si se habla con el pirata antes que con la sirena, esta desaparece durante el resto de la escena.
+
+Funciona correctamente. En la escena 3 no es obligatorio hablar con la sirena, pero sí con el pirata, de forma que los dos escenarios contemplados están controlados.
+
+ 
+ 
+ 
+
+•	En la escena 4, golpear la fuente con una estrella desplaza la fuente hacia arriba
+
+Posición de la fuente antes de ser golpeada por una estrella:
+ 
+Posición de la fuente después de ser golpeada por una estrella:
+ 
+
+
+6.2.        Solución a problemas encontrados
+A lo largo del desarrollo del proyecto, surgieron algunos problemas que requirieron investigación para ser solucionados. Los más destacados son los siguientes:
+-	Implementación del texto con decisiones: Supuso un desafío explorar las diferentes alternativas sugeridas para preparar el sistema de texto del juego. Finalmente, me decanté por Ink para escribir el diálogo por su sencillez y su capacidad de gestionar variables.
+-	Implementación de Firebase: Aunque lo había usado en Android, implementar Firebase correctamente resultó complicado porque los videos que explicaban eran demasiado específicos. Finalmente, la solución fue seguir las instrucciones de la página oficial con criterio.
+
+-	Build para Android: En cierto punto del desarrollo, mi proyecto superó el número de métodos que puede tener para generar el gradle, debido a la implementación de Firebase. La solución fue utilizar un gradle personalizado con multiindex.
+
+-	Sistema gráfico 2D: Fue un cambio respecto al 3D que vimos en clase. La preparación de Tilesets para poder dibujar los escenarios requirió buscar tutoriales. A lo largo del desarrollo proyecto ha sido importante buscar assets con estilos similares para poder crear un mundo coherente.
