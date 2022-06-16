@@ -1,0 +1,96 @@
+4. DISEÑO DE LA SOLUCIÓN
+4.1.        Diseño de la interfaz de usuario y prototipos
+En este apartado se definen las características que marcan la presentación de la aplicación, que tienen como objetivo ofrecer una experiencia agradable e intuitiva al usuario.
+Colores
+La paleta de colores escogida comprende azules y verdes suaves, que den la sensación de naturaleza que ambienta al pueblo donde se desarrolla la historia del juego.
+El azul es 8DFFF8. Transmite seguridad, tranquilidad, protección y salud.
+ 
+El verde es B1F5D0. Es el color de la esperanza, el optimismo y la buena suerte.
+ 
+
+Estética
+El juego se desarrolla en un escenario principal, el cual presenta una ambientación 2D. Para ello, se emplean assets que representan el entorno del juego ideado por el desarrollador, de forma comprensible para el jugador.
+
+Prototipado
+A continuación se muestran de forma conceptual las diferentes pantallas que el jugador verá a lo largo del juego.
+
+Pantalla inicial
+La interfaz que se presenta al jugador al iniciar el juego.
+
+ 
+
+	Pantalla de juego
+La pantalla en la que el jugador controla a su personaje.
+ 
+
+	Pantalla de diálogo
+La pantalla que se muestra en la parte inferior cuando se interactúa con otros personajes o elementos.
+ 
+
+Pantalla de decisión
+En algunos diálogos, el jugador deberá decidir entre las opciones propuestas para responder a los personajes. Algunas decisiones pueden afectar al desarrollo de la historia.
+ 
+		
+	Pantalla de minijuego
+En algunas partes de la historia, el jugador deberá poner a prueba su habilidad en minijuegos. Solo se jugarán una vez y su resultado será registrado. La siguiente imagen representa un minijuego donde debes disparar a los objetivos que van apareciendo.
+ 
+
+Pantalla de créditos
+Desde el menú de inicio, el jugador puede acceder a la pantalla de créditos, donde se acredita debidamente a los creadores de los assets utilizados en el juego.
+
+ 
+
+	Pantalla de resultados
+Al finalizar la historia, se presentará al jugador una pantalla que le muestra las decisiones y resultados obtenidos a lo largo del juego.
+ 
+
+4.2.        Diagrama de clases
+El objetivo del diagrama de clases es establecer los elementos principales del juego y las relaciones entre ellos.
+Protagonista
+El personaje que el jugador controla durante el juego. Será el que interactúe con los demás elementos del juego. Contará un un sistema de control y será perseguido por la cámara
+Interactuable
+Elementos con los que el protagonista interactuará durante el juego. Incluye personajes no controlables y otros objetos que lleven asociado diálogo. El sistema de diálogo se lleva a cabo mediante ficheros JSON generados con el lenguaje Ink, y será gestionado por un InkManager.
+Evento
+Son diálogos que se activan sin necesidad de interactuar con un personaje u objeto, y sirven para guiar la historia del juego. Comprenden, por ejemplo, pensamientos del protagonista al finalizar cada escena.
+Resultado
+Durante el transcurso del juego, el jugador irá generando resultados que se almacenan, afectan al desarrollo de la partida y serán mostrados al finalizar el juego. La gestión de resultados se lleva a cabo en un DecisionManager. Los resultados se pueden obtener de diferentes formas como responder a una pregunta, jugar a un minijuego o encontrar un coleccionable.
+Minijuego
+En determinadas partes del juego, el jugador será puesto a prueba en pequeños juegos de distinta naturaleza, que son gestionados individualmente con distintos scripts debido a sus necesidades específicas. 
+Coleccionable
+En todas las escenas del juego habrá un coleccionable que no es necesario encontrar para avanzar la historia, pero será tenido en cuenta.
+La siguiente imagen refleja el diagrama de clases:
+ 
+
+4.3.        Diseño de persistencia de la información
+El concepto en el que se basa el juego implica la necesidad de poder almacenar datos de diferentes usuarios para obtener estadísticas basadas en los resultados que se generan en las partidas. Para ello, se utilizará la plataforma Firebase, que utiliza lenguaje NoSQL para realizar consultas.
+Se contempla también la posibilidad de almacenar la información de las partidas realizadas en un dispositivo, mediante la herramienta phpMyAdmin, que utiliza lenguaje SQL
+La base de datos del juego contará con tres tablas:
+Usuario
+Recoge datos de los usuarios registrados. Sus campos son:
+•	id_usuario: Clave primaria, autoincremental
+•	correo: Cuenta de correo del usuario
+•	password: Clave de la cuenta del usuario
+•	permisos: Identifica si el usuario es jugador o administrador
+PartidaGuardada
+Recoge las variables que el juego debe tener en cuenta a lo largo de una partida, con el objetivo de tener un sistema de guardado eficaz. El juego guardará la partida al finalizar cada escena. Sus campos son:
+•	id_guardado: Clave primaria, autoincremental
+•	usuario: Clave secundaria. Es el id del usuario
+•	escena: Escena del juego en la que se encuentra el usuario. Se almacena para que al volver a jugar, el jugador aparezca en la escena que estaba jugando la última vez.
+•	Variables del juego: Distintos datos que se almacenan a lo largo de la partida, y que es necesario almacenar para que influyan a lo largo de la partida. Un ejemplo es el número de veces que encuentras el coleccionable.
+PartidaRegistrada
+Recoge las variables que los jugadores han conseguido a lo largo de la partida. Cuando se finaliza el juego, se realiza un registro en esta tabla, que el jugador podrá consultar. Sus campos son:
+•	id_registro: Clave primaria, autoincremental
+•	usuario: Clave secundaria. Es el id del usuario
+•	Variables del juego: Los diferentes resultados finales de la partida.
+		La siguiente imagen refleja el diseño de persistencia de la información:
+ 
+
+4.4.        Arquitectura del sistema
+El diagrama de arquitectura representa la estructura general de alto nivel del sistema. A continuación se muestra el diagrama, distinguiendo al cliente, el servidor, y la conexión entre ambos.
+	El servidor es Firebase, y cuenta con dos servicios que son útiles para el correcto funcionamiento de mi juego:
+•	Authentication: Permite registrar a los usuarios de manera sencilla. En este caso, el usuario debe ser un correo.
+•	Firestore Database:  Permite almacenar datos de la aplicación en una base de datos NoSQL. En mi aplicación almacena los datos del juego, para que el jugador pueda continuar jugando en otro momento conservando el progreso realizado anteriormente. Además, se consultará la base de datos para ver las estadísticas de usuarios después de finalizar la partida.
+
+ 
+
+La aplicación se desarrolla en Unity, una plataforma que ofrece muchas herramientas para el desarrollo de videojuegos. La aplicación está siendo desarrollada para Android, y probada también en Windows. Sería posible extender la aplicación a iOS, Windows, Linux, Mac o videoconsolas.
