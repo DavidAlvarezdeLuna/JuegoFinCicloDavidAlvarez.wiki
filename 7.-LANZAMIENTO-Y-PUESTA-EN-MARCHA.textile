@@ -1,0 +1,19 @@
+7. LANZAMIENTO Y PUESTA EN MARCHA
+De cara al lanzamiento del producto, tengo que considerar dos aspectos relevantes: La integración de Firebase y la publicacion en Play Store.
+Integración de Firebase
+	Para gestionar los usuarios y sus datos, es necesario integrar el juego con Firebase. Para ello, se crea un proyecto de Firebase, que se asocia al juego pulsando el haz clic en el ícono de Unity. 
+ 
+Se siguen los pasos indicados y se obtiene un archivo google-services.json, que debe incluirse en la carpeta Assets del juego.
+	Tras seguir estos pasos, es necesario instalar en Unity los paquetes realcionados con Firebase que se van a utilizar. En mi caso, se instalaron FirebaseAnalytics, FirebaseAuth y FirebaseFirestore.
+Finalmente, se agregó el código indicado en la página oficial para asegurar la conexión entre el juego y Firebase.
+ 
+
+Publicación en Play Store
+	Para poder publicar el juego en Play Store, se deben seguir una serie de pasos:
+-	Crear una cuenta de desarrollador: Se proporciona la información solicitada y se pagan 25 euros como cuota de registro. Los usuarios verán el nombre de desarrollador indicado. En caso de incluir apps con pagos, también se debe configurar un perfil de pagos.
+-	Crear la app: Se selecciona crear aplicación y se indica el idioma y el nombre que se verá en la tienda.
+-	Completar la ficha del producto: Incluye el nombre de la app, descripción breve, descripción completa, idioma, imágenes, género del juego, datos de contacto y política de privacidad.
+-	Subir la APK: Se sube una versión del código fuente. Se puede elegir entre lanzar una prueba interna, una versión cerrada para testear, una versión abierta o una versión de producción para todos los usuarios.
+-	Clasificación del contenido: Debe completarse un documento sobre clasificación del contenido, que incluye información como la edad recomendada. Si no se cumplimenta la aplicación será eliminada de la tienda.
+-	Establecer precio y países de distribución: Una aplicación de pago puede cambiar a gratuita, pero no al revés.
+-	Enviar la app a revisión: Se revisa la app. Puede tardar hasta dos días dias. Si se supera la revisión, la app se sube a Play Store.
