@@ -50,69 +50,7 @@ Mi producto ofrece al consumidor una alternativa que mezcla el encanto de los gr
 La intención es que los jugadores a los que les guste este tipo de juegos pasen un rato entretenido.
 Si la calidad del juego finalizado es suficiente, el proyecto finalizado será distribuido al público mediante plataformas de compra de juegos, como Play Store.
 
-2. PLANIFICACIÓN DE TAREAS Y ESTIMACIÓN DE COSTES
-	2.1.	Planificación de tareas
-	2.1.1.	Planificación
-La planificación de tareas se hace desde Github, en su apartado de Projects. La siguiente imagen representa la planificación en una fase intermedia del proyecto, en formato kanban.
- 
 
-Los hitos llevados a cabo a lo largo de la elaboración de este documento son los siguientes:
-•	03/04/2022: Explicación resumida del proyecto.
-•	10/04/2022: Análisis de la solución (requisitos, mapas de usuario...)
-•	15/04/2022: Estudio de mercado, valor del producto.
-•	22/04/2022: Análisis de escenarios (casos de uso, mapas de interacción...)
-•	06/05/2022: Estimación de costes y recursos: hardware, software y humanos. Herramientas usadas. Gestión de riesgos. 
-•	13/05/2022: Diseño de la interfaz de usuario y prototipos.
-•	18/05/2022: Diagrama de clases. Diseño de la persistencia de la información (Relacional, NoSQL...).
-•	23/05/2022: Arquitectura del sistema
-•	29/05/2022: Análisis tecnológico.
-•	12/06/2022: Elementos a implementar.
-•	19/06/2022: Entrega de proyecto, documentación y repositorio.
-
-	2.1.2.	Flujo de trabajo en Gitflow
-El flujo de trabajo del proyecto cuenta con dos ramas: Main y Develop, ambas publicadas en remoto. Se trabajará sobre la rama Develop y el progreso se pasará a la rama Main cuando se consideré que se han realizado cambios estables en la aplicación.
-Para gestionar la elevada cantidad de archivos que se generan en un proyecto de Unity, me apoyo de la aplicación GitHub Desktop.
-
-	2.1.3.	Wiki del proyecto
-Para incluir la documentación del proyecto, Github cuenta con un apartado Wiki, donde publicaré el documento con información referente al proyecto que estoy realizando actualmente, el cual se continuará actualizando en sucesivas entregas.
-
-	2.2.	Estimación de costes y recursos
-La estimación de costes variará durante el desarrollo del proyecto, debido a las necesidades que puedan surgir, como pueden ser la publicación del juego o la necesidad de comprar assets para mejorar la calidad del producto final.
-
-2.2.1.	Hardware
-Las necesidades de Hardware en el proyecto son escasas, debido a que disponía del material utilizado para el desarrollo del proyecto y comprobación de su funcionamiento. Un ordenador y un dispositivo móvil. También se contará con una memoria externa para almacenar una copia del proyecto.
-
-2.2.2.	Software
-•	Unity: Programa de desarrollo de videojuegos. Gratuito
-•	Assets de Unity: Elementos utilizados en la elaboración del juego, como sprites o efectos de sonido. Se utilizan assets gratuitos, aunque no se descarta la posibilidad de recurrir a pagar por assets si son determinantes para el proyecto y no puedo emularlos con herramientas gratuitas.
-•	Visual studio Community: IDE para programación en distintos lenguajes, incluido C#. Gratuito.
-•	Github y Github Desktop: Plataforma de control de versiones en remoto (Github) o en local (Github Desktop). Gratuitos.
-•	FireBase: Plataforma ubicada en la nube que permite la sincronización de proyectos. Gratuito para mis necesidades actuales en el proyecto (almacenar datos de jugadores y variables generadas durante la partida).
-•	Software para edición de assets y elaboración de retratos de los personajes (IbisPaint X), gratuito.
-•	Microsoft Office: Paquete de aplicaciones de escritorio para la creación y edición de documentos. Licencia disponible.
-•	PlayStore: Plataforma de distribución de aplicaciones de Android. 25€ por aplicación publicada.
-
-2.2.3.	Humanos
-El proyecto será desarrollado por una persona, que distribuirá su tiempo entre el desarrollo del juego (código, búsqueda y preparación de assets, pruebas), y la elaboración de documentación.
-Tiempo dedicado al desarrollo del juego: 300 horas.
-Tiempo dedicado a elaborar la documentación: 50 horas.
-
-	2.3.	Herramientas usadas
-El desarrollo del juego se realizará a través de la herramienta especializada Unity. El código del juego se escribe en Visual Studio Community. La preparación de algunos assets personalizados se realiza a través de IbisPaint X. La elaboración de documentación se realiza con Microsoft Office y Google Docs. Para el control de versiones se emplea Github.
-
-2.4.	Gestión de riesgos
-Planificación:
-•	Problemas derivados del tiempo de entrega: La prioridad es finalizar una versión estable del proyecto, que demuestre sus funcionalidades y sea capaz de expresar la idea del proyecto. Una vez elaborada esa versión, se buscará mejorar la ambientación del juego y añadir contenido.
-•	Retrasos respecto a la planificación: Se priorizará el funcionamiento juego sobre la duración y detalles estéticos.
-	Organización y Gestión:
-•	Una sola persona a cargo del proyecto: Los esfuerzos se centran en poder hacer una partida completa del juego. Cuando se alcance ese objetivo, se priorizará mejorar el juego y el código.
-	Herramientas de desarrollo:
-•	Alguna herramienta no funciona como se esperaba: Se intentará solucionar el problema. Si no es posible, se buscará una alternativa o se intentará que el proyecto funcione sin esa herramienta (por ejemplo, si no es posible implementar un sistema de guardado, se exigirá que se supere el juego en una sesión de juego, y se reducirá la duración si se cree necesario).
-•	La curva de aprendizaje de las herramientas es elevada: Antes de implementar una herramienta no conocida, se estudiará la funcionalidad principal, para asegurarse de que puede realizar la función deseada de forma sencilla.
-Producto:
-•	El código no está estructurado de forma óptima: Se prioriza que el juego realice las funcionalidades pretendidas. Debido a la naturaleza cambiante del juego y a posibles problemas, el código puede no estar estructurado de la mejor manera posible. Cuando se finalice el juego, se realizará una revisión exhaustiva del código con el objetivo de mejorarlo.
-•	Falta de calidad: Al priorizar la finalización de una partida, es posible que algunos puntos concretos no queden ambientados como se desearía. Si no suponen un problema a la hora de continuar el proyecto, se tratarán posteriormente (Por ejemplo, que un personaje no se mueva como se desea pero llegue igualmente a su destino).
-•	Problemas al intentar hacer más accesible el proyecto: En este caso, el proyecto está siendo probado en Windows (durante la elaboración del juego) y Android (la plataforma donde se va a lanzar el producto final). Extender el proyecto a otros sistemas, como Linux o iOS, podría presentar complicaciones que no forman parte del propósito inicial del proyecto.
 
 3. ANÁLISIS DE LA SOLUCIÓN
 3.1.        Requisitos 
